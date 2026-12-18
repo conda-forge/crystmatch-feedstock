@@ -1,5 +1,5 @@
 {% set name = "crystmatch" %}
-{% set version = "2.2.0" %}
+{% set version = "2.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/crystmatch-{{ version }}.tar.gz
-  sha256: d6ec6c467b39cdc74124f8b4fdcaf111bbe43b91b6597ee39ebe056f05a894f6
+  sha256: 78a4f72386599272e66dbaa0f5f2a1cba1d34329ddf921de8e8c4bd7e6a6d3f7
 
 build:
   entry_points:
